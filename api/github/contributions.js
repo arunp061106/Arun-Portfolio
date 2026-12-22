@@ -166,17 +166,95 @@ module.exports = async function handler(req, res) {
       const dayByDate = new Map();
       rawDays.forEach(d => dayByDate.set(d.date, d));
 
+      // Fetch live events and recently pushed repos to overlay latest commits onto today's date
+      try {
+        const ghHeaders = { 'User-Agent': 'Portfolio-App', 'Accept': 'application/vnd.github.v3+json' };
+        if (process.env.GITHUB_TOKEN) ghHeaders['Authorization'] = `token ${process.env.GITHUB_TOKEN}`;
+        const [reposRes, eventsRes] = await Promise.all([
+          fetch(`https://api.github.com/users/${encodeURIComponent(username)}/repos?sort=pushed&per_page=6`, { headers: ghHeaders }).catch(() => null),
+          fetch(`https://api.github.com/users/${encodeURIComponent(username)}/events?per_page=50`, { headers: ghHeaders }).catch(() => null)
+        ]);
+
+        const liveCommitsByDate = {};
+        if (reposRes && reposRes.ok) {
+          const repos = await reposRes.json();
+          if (Array.isArray(repos)) {
+            const commitFetches = repos.slice(0, 4).map(r =>
+              fetch(`https://api.github.com/repos/${encodeURIComponent(username)}/${encodeURIComponent(r.name)}/commits?per_page=15`, { headers: ghHeaders })
+                .then(res => res.ok ? res.json() : [])
+                .catch(() => [])
+            );
+            const allRepoCommits = await Promise.all(commitFetches);
+            allRepoCommits.forEach(cList => {
+              if (Array.isArray(cList)) {
+                cList.forEach(c => {
+                  const rawDate = c.commit?.author?.date || c.commit?.committer?.date;
+                  if (rawDate) {
+                    const cd = new Date(rawDate);
+                    const dateStr = cd.toISOString().slice(0, 10);
+                    liveCommitsByDate[dateStr] = (liveCommitsByDate[dateStr] || 0) + 1;
+                  }
+                });
+              }
+            });
+          }
+        }
+
+        if (eventsRes && eventsRes.ok) {
+          const events = await eventsRes.json();
+          if (Array.isArray(events)) {
+            events.filter(e => e.type === 'PushEvent').forEach(e => {
+              if (e.created_at) {
+                const cd = new Date(e.created_at);
+                const dateStr = cd.toISOString().slice(0, 10);
+                const cCount = e.payload?.commits?.length || 1;
+                liveCommitsByDate[dateStr] = Math.max(liveCommitsByDate[dateStr] || 0, cCount);
+              }
+            });
+          }
+        }
+
+        // Overlay onto dayByDate
+        Object.entries(liveCommitsByDate).forEach(([dStr, count]) => {
+          if (dayByDate.has(dStr)) {
+            const existing = dayByDate.get(dStr);
+            const total = Math.max(existing.count || 0, count);
+            existing.count = total;
+            existing.level = total >= 9 ? 4 : (total >= 5 ? 3 : (total >= 3 ? 2 : (total > 0 ? 1 : 0)));
+            existing.tooltip = `${total} contribution${total === 1 ? '' : 's'} on ${dStr}`;
+          } else {
+            const level = count >= 9 ? 4 : (count >= 5 ? 3 : (count >= 3 ? 2 : (count > 0 ? 1 : 0)));
+            const newDay = {
+              date: dStr,
+              count,
+              level,
+              tooltip: `${count} contribution${count === 1 ? '' : 's'} on ${dStr}`
+            };
+            dayByDate.set(dStr, newDay);
+            rawDays.push(newDay);
+          }
+        });
+        rawDays.sort((a, b) => a.date.localeCompare(b.date));
+      } catch (liveErr) {
+        console.warn('Could not overlay live commits onto heatmap:', liveErr.message);
+      }
+
       // Ensure calendar reaches today and accounts for latest days
       const now = new Date();
-      const todayStr = now.toISOString().split('T')[0];
+      const todayYear = now.getFullYear();
+      const todayMonth = String(now.getMonth() + 1).padStart(2, '0');
+      const todayDayNum = String(now.getDate()).padStart(2, '0');
+      const todayStr = `${todayYear}-${todayMonth}-${todayDayNum}`;
+
       if (!dayByDate.has(todayStr)) {
-        dayByDate.set(todayStr, {
+        const todayDay = {
           date: todayStr,
           count: 0,
           level: 0,
           tooltip: `No contributions on ${todayStr}`
-        });
-        rawDays.push(dayByDate.get(todayStr));
+        };
+        dayByDate.set(todayStr, todayDay);
+        rawDays.push(todayDay);
         rawDays.sort((a, b) => a.date.localeCompare(b.date));
       }
 
@@ -189,7 +267,7 @@ module.exports = async function handler(req, res) {
       const endDate = new Date(maxDate);
       endDate.setUTCDate(endDate.getUTCDate() + (6 - endDate.getUTCDay()));
 
-      const weeks = [];
+      let weeks = [];
       let curWeek = [];
       const cur = new Date(startDate);
 
@@ -198,13 +276,18 @@ module.exports = async function handler(req, res) {
         const m = String(cur.getUTCMonth() + 1).padStart(2, '0');
         const d = String(cur.getUTCDate()).padStart(2, '0');
         const dateStr = `${y}-${m}-${d}`;
-        const dayData = dayByDate.get(dateStr) || {
-          date: dateStr,
-          count: 0,
-          level: 0,
-          tooltip: `No contributions on ${dateStr}`
-        };
-        curWeek.push(dayData);
+        if (dateStr > todayStr && (year === 'last' || !year)) {
+          // Future day in the current week should be null so it renders as hidden
+          curWeek.push(null);
+        } else {
+          const dayData = dayByDate.get(dateStr) || {
+            date: dateStr,
+            count: 0,
+            level: 0,
+            tooltip: `No contributions on ${dateStr}`
+          };
+          curWeek.push(dayData);
+        }
         if (curWeek.length === 7) {
           weeks.push({ days: curWeek });
           curWeek = [];
@@ -219,16 +302,26 @@ module.exports = async function handler(req, res) {
         weeks.push({ days: curWeek });
       }
 
-      // Calculate total contributions
+      // For rolling year view, keep exactly the 53 most recent weeks
+      if ((year === 'last' || !year) && weeks.length > 53) {
+        weeks = weeks.slice(weeks.length - 53);
+      }
+
+      // Calculate total contributions & active days
       let calculatedTotal = 0;
+      let activeDays = 0;
       weeks.forEach(w => w.days.forEach(d => {
-        if (d && d.count > 0) calculatedTotal += d.count;
+        if (d && d.count > 0) {
+          calculatedTotal += d.count;
+          activeDays++;
+        }
       }));
 
       result = {
         username,
         year,
-        totalContributions: Math.max(totalContributions, calculatedTotal, 253),
+        totalContributions: Math.max(totalContributions, calculatedTotal),
+        activeDays,
         weeks,
         availableYears: ['2026', '2025'],
         updatedAt: new Date().toISOString()
