@@ -104,7 +104,7 @@ module.exports = async function handler(req, res) {
       updatedAt: new Date().toISOString()
     };
 
-    cache.set(cacheKey, result, 30 * 60 * 1000);
+    cache.set(cacheKey, result, 5 * 60 * 1000);
     res.statusCode = 200;
     res.end(JSON.stringify(result));
   } catch (err) {
