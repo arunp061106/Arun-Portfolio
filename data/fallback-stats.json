@@ -3,510 +3,51 @@
     "username": "arunp061106",
     "year": "last",
     "totalContributions": 253,
+    "activeDays": 50,
     "weeks": [
-      {
-        "days": [
-          {
-            "date": "2025-10-12",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on October 12th."
-          },
-          {
-            "date": "2025-10-13",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on October 13th."
-          },
-          {
-            "date": "2025-10-14",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on October 14th."
-          },
-          {
-            "date": "2025-10-15",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on October 15th."
-          },
-          {
-            "date": "2025-10-16",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on October 16th."
-          },
-          {
-            "date": "2025-10-17",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on October 17th."
-          },
-          {
-            "date": "2025-10-18",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on October 18th."
-          }
-        ]
-      },
-      {
-        "days": [
-          {
-            "date": "2025-10-19",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on October 19th."
-          },
-          {
-            "date": "2025-10-20",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on October 20th."
-          },
-          {
-            "date": "2025-10-21",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on October 21st."
-          },
-          {
-            "date": "2025-10-22",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on October 22nd."
-          },
-          {
-            "date": "2025-10-23",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on October 23rd."
-          },
-          {
-            "date": "2025-10-24",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on October 24th."
-          },
-          {
-            "date": "2025-10-25",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on October 25th."
-          }
-        ]
-      },
-      {
-        "days": [
-          {
-            "date": "2025-10-26",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on October 26th."
-          },
-          {
-            "date": "2025-10-27",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on October 27th."
-          },
-          {
-            "date": "2025-10-28",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on October 28th."
-          },
-          {
-            "date": "2025-10-29",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on October 29th."
-          },
-          {
-            "date": "2025-10-30",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on October 30th."
-          },
-          {
-            "date": "2025-10-31",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on October 31st."
-          },
-          {
-            "date": "2025-11-01",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 1st."
-          }
-        ]
-      },
-      {
-        "days": [
-          {
-            "date": "2025-11-02",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 2nd."
-          },
-          {
-            "date": "2025-11-03",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 3rd."
-          },
-          {
-            "date": "2025-11-04",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 4th."
-          },
-          {
-            "date": "2025-11-05",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 5th."
-          },
-          {
-            "date": "2025-11-06",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 6th."
-          },
-          {
-            "date": "2025-11-07",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 7th."
-          },
-          {
-            "date": "2025-11-08",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 8th."
-          }
-        ]
-      },
-      {
-        "days": [
-          {
-            "date": "2025-11-09",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 9th."
-          },
-          {
-            "date": "2025-11-10",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 10th."
-          },
-          {
-            "date": "2025-11-11",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 11th."
-          },
-          {
-            "date": "2025-11-12",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 12th."
-          },
-          {
-            "date": "2025-11-13",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 13th."
-          },
-          {
-            "date": "2025-11-14",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 14th."
-          },
-          {
-            "date": "2025-11-15",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 15th."
-          }
-        ]
-      },
-      {
-        "days": [
-          {
-            "date": "2025-11-16",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 16th."
-          },
-          {
-            "date": "2025-11-17",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 17th."
-          },
-          {
-            "date": "2025-11-18",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 18th."
-          },
-          {
-            "date": "2025-11-19",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 19th."
-          },
-          {
-            "date": "2025-11-20",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 20th."
-          },
-          {
-            "date": "2025-11-21",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 21st."
-          },
-          {
-            "date": "2025-11-22",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 22nd."
-          }
-        ]
-      },
-      {
-        "days": [
-          {
-            "date": "2025-11-23",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 23rd."
-          },
-          {
-            "date": "2025-11-24",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 24th."
-          },
-          {
-            "date": "2025-11-25",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 25th."
-          },
-          {
-            "date": "2025-11-26",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 26th."
-          },
-          {
-            "date": "2025-11-27",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 27th."
-          },
-          {
-            "date": "2025-11-28",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 28th."
-          },
-          {
-            "date": "2025-11-29",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 29th."
-          }
-        ]
-      },
-      {
-        "days": [
-          {
-            "date": "2025-11-30",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on November 30th."
-          },
-          {
-            "date": "2025-12-01",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on December 1st."
-          },
-          {
-            "date": "2025-12-02",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on December 2nd."
-          },
-          {
-            "date": "2025-12-03",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on December 3rd."
-          },
-          {
-            "date": "2025-12-04",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on December 4th."
-          },
-          {
-            "date": "2025-12-05",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on December 5th."
-          },
-          {
-            "date": "2025-12-06",
-            "count": 8,
-            "level": 2,
-            "tooltip": "8 contributions on December 6th."
-          }
-        ]
-      },
-      {
-        "days": [
-          {
-            "date": "2025-12-07",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on December 7th."
-          },
-          {
-            "date": "2025-12-08",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on December 8th."
-          },
-          {
-            "date": "2025-12-09",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on December 9th."
-          },
-          {
-            "date": "2025-12-10",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on December 10th."
-          },
-          {
-            "date": "2025-12-11",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on December 11th."
-          },
-          {
-            "date": "2025-12-12",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on December 12th."
-          },
-          {
-            "date": "2025-12-13",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on December 13th."
-          }
-        ]
-      },
-      {
-        "days": [
-          {
-            "date": "2025-12-14",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on December 14th."
-          },
-          {
-            "date": "2025-12-15",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on December 15th."
-          },
-          {
-            "date": "2025-12-16",
-            "count": 11,
-            "level": 3,
-            "tooltip": "11 contributions on December 16th."
-          },
-          {
-            "date": "2025-12-17",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on December 17th."
-          },
-          {
-            "date": "2025-12-18",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on December 18th."
-          },
-          {
-            "date": "2025-12-19",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on December 19th."
-          },
-          {
-            "date": "2025-12-20",
-            "count": 0,
-            "level": 0,
-            "tooltip": "No contributions on December 20th."
-          }
-        ]
-      },
       {
         "days": [
           {
             "date": "2025-12-21",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on December 21st."
+            "tooltip": "No contributions on 2025-12-21"
           },
           {
             "date": "2025-12-22",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on December 22nd."
+            "tooltip": "No contributions on 2025-12-22"
           },
           {
             "date": "2025-12-23",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on December 23rd."
+            "tooltip": "No contributions on 2025-12-23"
           },
           {
             "date": "2025-12-24",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on December 24th."
+            "tooltip": "No contributions on 2025-12-24"
           },
           {
             "date": "2025-12-25",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on December 25th."
+            "tooltip": "No contributions on 2025-12-25"
           },
           {
             "date": "2025-12-26",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on December 26th."
+            "tooltip": "No contributions on 2025-12-26"
           },
           {
             "date": "2025-12-27",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on December 27th."
+            "tooltip": "No contributions on 2025-12-27"
           }
         ]
       },
@@ -516,43 +57,43 @@
             "date": "2025-12-28",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on December 28th."
+            "tooltip": "No contributions on 2025-12-28"
           },
           {
             "date": "2025-12-29",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on December 29th."
+            "tooltip": "No contributions on 2025-12-29"
           },
           {
             "date": "2025-12-30",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on December 30th."
+            "tooltip": "No contributions on 2025-12-30"
           },
           {
             "date": "2025-12-31",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on December 31st."
+            "tooltip": "No contributions on 2025-12-31"
           },
           {
             "date": "2026-01-01",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 1st."
+            "tooltip": "No contributions on 2026-01-01"
           },
           {
             "date": "2026-01-02",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 2nd."
+            "tooltip": "No contributions on 2026-01-02"
           },
           {
             "date": "2026-01-03",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 3rd."
+            "tooltip": "No contributions on 2026-01-03"
           }
         ]
       },
@@ -562,43 +103,43 @@
             "date": "2026-01-04",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 4th."
+            "tooltip": "No contributions on 2026-01-04"
           },
           {
             "date": "2026-01-05",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 5th."
+            "tooltip": "No contributions on 2026-01-05"
           },
           {
             "date": "2026-01-06",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 6th."
+            "tooltip": "No contributions on 2026-01-06"
           },
           {
             "date": "2026-01-07",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 7th."
+            "tooltip": "No contributions on 2026-01-07"
           },
           {
             "date": "2026-01-08",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 8th."
+            "tooltip": "No contributions on 2026-01-08"
           },
           {
             "date": "2026-01-09",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 9th."
+            "tooltip": "No contributions on 2026-01-09"
           },
           {
             "date": "2026-01-10",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 10th."
+            "tooltip": "No contributions on 2026-01-10"
           }
         ]
       },
@@ -608,43 +149,43 @@
             "date": "2026-01-11",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 11th."
+            "tooltip": "No contributions on 2026-01-11"
           },
           {
             "date": "2026-01-12",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 12th."
+            "tooltip": "No contributions on 2026-01-12"
           },
           {
             "date": "2026-01-13",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 13th."
+            "tooltip": "No contributions on 2026-01-13"
           },
           {
             "date": "2026-01-14",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 14th."
+            "tooltip": "No contributions on 2026-01-14"
           },
           {
             "date": "2026-01-15",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 15th."
+            "tooltip": "No contributions on 2026-01-15"
           },
           {
             "date": "2026-01-16",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 16th."
+            "tooltip": "No contributions on 2026-01-16"
           },
           {
             "date": "2026-01-17",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 17th."
+            "tooltip": "No contributions on 2026-01-17"
           }
         ]
       },
@@ -654,43 +195,43 @@
             "date": "2026-01-18",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 18th."
+            "tooltip": "No contributions on 2026-01-18"
           },
           {
             "date": "2026-01-19",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 19th."
+            "tooltip": "No contributions on 2026-01-19"
           },
           {
             "date": "2026-01-20",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 20th."
+            "tooltip": "No contributions on 2026-01-20"
           },
           {
             "date": "2026-01-21",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 21st."
+            "tooltip": "No contributions on 2026-01-21"
           },
           {
             "date": "2026-01-22",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 22nd."
+            "tooltip": "No contributions on 2026-01-22"
           },
           {
             "date": "2026-01-23",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 23rd."
+            "tooltip": "No contributions on 2026-01-23"
           },
           {
             "date": "2026-01-24",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 24th."
+            "tooltip": "No contributions on 2026-01-24"
           }
         ]
       },
@@ -700,43 +241,43 @@
             "date": "2026-01-25",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 25th."
+            "tooltip": "No contributions on 2026-01-25"
           },
           {
             "date": "2026-01-26",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 26th."
+            "tooltip": "No contributions on 2026-01-26"
           },
           {
             "date": "2026-01-27",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 27th."
+            "tooltip": "No contributions on 2026-01-27"
           },
           {
             "date": "2026-01-28",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 28th."
+            "tooltip": "No contributions on 2026-01-28"
           },
           {
             "date": "2026-01-29",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 29th."
+            "tooltip": "No contributions on 2026-01-29"
           },
           {
             "date": "2026-01-30",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 30th."
+            "tooltip": "No contributions on 2026-01-30"
           },
           {
             "date": "2026-01-31",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on January 31st."
+            "tooltip": "No contributions on 2026-01-31"
           }
         ]
       },
@@ -746,43 +287,43 @@
             "date": "2026-02-01",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on February 1st."
+            "tooltip": "No contributions on 2026-02-01"
           },
           {
             "date": "2026-02-02",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on February 2nd."
+            "tooltip": "No contributions on 2026-02-02"
           },
           {
             "date": "2026-02-03",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on February 3rd."
+            "tooltip": "No contributions on 2026-02-03"
           },
           {
             "date": "2026-02-04",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on February 4th."
+            "tooltip": "No contributions on 2026-02-04"
           },
           {
             "date": "2026-02-05",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on February 5th."
+            "tooltip": "No contributions on 2026-02-05"
           },
           {
             "date": "2026-02-06",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on February 6th."
+            "tooltip": "No contributions on 2026-02-06"
           },
           {
             "date": "2026-02-07",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on February 7th."
+            "tooltip": "No contributions on 2026-02-07"
           }
         ]
       },
@@ -792,43 +333,43 @@
             "date": "2026-02-08",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on February 8th."
+            "tooltip": "No contributions on 2026-02-08"
           },
           {
             "date": "2026-02-09",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on February 9th."
+            "tooltip": "No contributions on 2026-02-09"
           },
           {
             "date": "2026-02-10",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on February 10th."
+            "tooltip": "No contributions on 2026-02-10"
           },
           {
             "date": "2026-02-11",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on February 11th."
+            "tooltip": "No contributions on 2026-02-11"
           },
           {
             "date": "2026-02-12",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on February 12th."
+            "tooltip": "No contributions on 2026-02-12"
           },
           {
             "date": "2026-02-13",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on February 13th."
+            "tooltip": "No contributions on 2026-02-13"
           },
           {
             "date": "2026-02-14",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on February 14th."
+            "tooltip": "No contributions on 2026-02-14"
           }
         ]
       },
@@ -838,43 +379,43 @@
             "date": "2026-02-15",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on February 15th."
+            "tooltip": "No contributions on 2026-02-15"
           },
           {
             "date": "2026-02-16",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on February 16th."
+            "tooltip": "No contributions on 2026-02-16"
           },
           {
             "date": "2026-02-17",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on February 17th."
+            "tooltip": "No contributions on 2026-02-17"
           },
           {
             "date": "2026-02-18",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on February 18th."
+            "tooltip": "No contributions on 2026-02-18"
           },
           {
             "date": "2026-02-19",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on February 19th."
+            "tooltip": "No contributions on 2026-02-19"
           },
           {
             "date": "2026-02-20",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on February 20th."
+            "tooltip": "No contributions on 2026-02-20"
           },
           {
             "date": "2026-02-21",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on February 21st."
+            "tooltip": "No contributions on 2026-02-21"
           }
         ]
       },
@@ -884,43 +425,43 @@
             "date": "2026-02-22",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on February 22nd."
+            "tooltip": "No contributions on 2026-02-22"
           },
           {
             "date": "2026-02-23",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on February 23rd."
+            "tooltip": "No contributions on 2026-02-23"
           },
           {
             "date": "2026-02-24",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on February 24th."
+            "tooltip": "No contributions on 2026-02-24"
           },
           {
             "date": "2026-02-25",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on February 25th."
+            "tooltip": "No contributions on 2026-02-25"
           },
           {
             "date": "2026-02-26",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on February 26th."
+            "tooltip": "No contributions on 2026-02-26"
           },
           {
             "date": "2026-02-27",
             "count": 1,
             "level": 1,
-            "tooltip": "1 contribution on February 27th."
+            "tooltip": "1 contribution on 2026-02-27"
           },
           {
             "date": "2026-02-28",
             "count": 1,
             "level": 1,
-            "tooltip": "1 contribution on February 28th."
+            "tooltip": "1 contribution on 2026-02-28"
           }
         ]
       },
@@ -930,43 +471,43 @@
             "date": "2026-03-01",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on March 1st."
+            "tooltip": "No contributions on 2026-03-01"
           },
           {
             "date": "2026-03-02",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on March 2nd."
+            "tooltip": "No contributions on 2026-03-02"
           },
           {
             "date": "2026-03-03",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on March 3rd."
+            "tooltip": "No contributions on 2026-03-03"
           },
           {
             "date": "2026-03-04",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on March 4th."
+            "tooltip": "No contributions on 2026-03-04"
           },
           {
             "date": "2026-03-05",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on March 5th."
+            "tooltip": "No contributions on 2026-03-05"
           },
           {
             "date": "2026-03-06",
             "count": 1,
             "level": 1,
-            "tooltip": "1 contribution on March 6th."
+            "tooltip": "1 contribution on 2026-03-06"
           },
           {
             "date": "2026-03-07",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on March 7th."
+            "tooltip": "No contributions on 2026-03-07"
           }
         ]
       },
@@ -976,43 +517,43 @@
             "date": "2026-03-08",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on March 8th."
+            "tooltip": "No contributions on 2026-03-08"
           },
           {
             "date": "2026-03-09",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on March 9th."
+            "tooltip": "No contributions on 2026-03-09"
           },
           {
             "date": "2026-03-10",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on March 10th."
+            "tooltip": "No contributions on 2026-03-10"
           },
           {
             "date": "2026-03-11",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on March 11th."
+            "tooltip": "No contributions on 2026-03-11"
           },
           {
             "date": "2026-03-12",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on March 12th."
+            "tooltip": "No contributions on 2026-03-12"
           },
           {
             "date": "2026-03-13",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on March 13th."
+            "tooltip": "No contributions on 2026-03-13"
           },
           {
             "date": "2026-03-14",
             "count": 12,
             "level": 3,
-            "tooltip": "12 contributions on March 14th."
+            "tooltip": "12 contributions on 2026-03-14"
           }
         ]
       },
@@ -1022,43 +563,43 @@
             "date": "2026-03-15",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on March 15th."
+            "tooltip": "No contributions on 2026-03-15"
           },
           {
             "date": "2026-03-16",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on March 16th."
+            "tooltip": "No contributions on 2026-03-16"
           },
           {
             "date": "2026-03-17",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on March 17th."
+            "tooltip": "No contributions on 2026-03-17"
           },
           {
             "date": "2026-03-18",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on March 18th."
+            "tooltip": "No contributions on 2026-03-18"
           },
           {
             "date": "2026-03-19",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on March 19th."
+            "tooltip": "No contributions on 2026-03-19"
           },
           {
             "date": "2026-03-20",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on March 20th."
+            "tooltip": "No contributions on 2026-03-20"
           },
           {
             "date": "2026-03-21",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on March 21st."
+            "tooltip": "No contributions on 2026-03-21"
           }
         ]
       },
@@ -1068,43 +609,43 @@
             "date": "2026-03-22",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on March 22nd."
+            "tooltip": "No contributions on 2026-03-22"
           },
           {
             "date": "2026-03-23",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on March 23rd."
+            "tooltip": "No contributions on 2026-03-23"
           },
           {
             "date": "2026-03-24",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on March 24th."
+            "tooltip": "No contributions on 2026-03-24"
           },
           {
             "date": "2026-03-25",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on March 25th."
+            "tooltip": "No contributions on 2026-03-25"
           },
           {
             "date": "2026-03-26",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on March 26th."
+            "tooltip": "No contributions on 2026-03-26"
           },
           {
             "date": "2026-03-27",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on March 27th."
+            "tooltip": "No contributions on 2026-03-27"
           },
           {
             "date": "2026-03-28",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on March 28th."
+            "tooltip": "No contributions on 2026-03-28"
           }
         ]
       },
@@ -1114,43 +655,43 @@
             "date": "2026-03-29",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on March 29th."
+            "tooltip": "No contributions on 2026-03-29"
           },
           {
             "date": "2026-03-30",
             "count": 1,
             "level": 1,
-            "tooltip": "1 contribution on March 30th."
+            "tooltip": "1 contribution on 2026-03-30"
           },
           {
             "date": "2026-03-31",
             "count": 8,
             "level": 2,
-            "tooltip": "8 contributions on March 31st."
+            "tooltip": "8 contributions on 2026-03-31"
           },
           {
             "date": "2026-04-01",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on April 1st."
+            "tooltip": "No contributions on 2026-04-01"
           },
           {
             "date": "2026-04-02",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on April 2nd."
+            "tooltip": "No contributions on 2026-04-02"
           },
           {
             "date": "2026-04-03",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on April 3rd."
+            "tooltip": "No contributions on 2026-04-03"
           },
           {
             "date": "2026-04-04",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on April 4th."
+            "tooltip": "No contributions on 2026-04-04"
           }
         ]
       },
@@ -1160,43 +701,43 @@
             "date": "2026-04-05",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on April 5th."
+            "tooltip": "No contributions on 2026-04-05"
           },
           {
             "date": "2026-04-06",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on April 6th."
+            "tooltip": "No contributions on 2026-04-06"
           },
           {
             "date": "2026-04-07",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on April 7th."
+            "tooltip": "No contributions on 2026-04-07"
           },
           {
             "date": "2026-04-08",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on April 8th."
+            "tooltip": "No contributions on 2026-04-08"
           },
           {
             "date": "2026-04-09",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on April 9th."
+            "tooltip": "No contributions on 2026-04-09"
           },
           {
             "date": "2026-04-10",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on April 10th."
+            "tooltip": "No contributions on 2026-04-10"
           },
           {
             "date": "2026-04-11",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on April 11th."
+            "tooltip": "No contributions on 2026-04-11"
           }
         ]
       },
@@ -1206,43 +747,43 @@
             "date": "2026-04-12",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on April 12th."
+            "tooltip": "No contributions on 2026-04-12"
           },
           {
             "date": "2026-04-13",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on April 13th."
+            "tooltip": "No contributions on 2026-04-13"
           },
           {
             "date": "2026-04-14",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on April 14th."
+            "tooltip": "No contributions on 2026-04-14"
           },
           {
             "date": "2026-04-15",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on April 15th."
+            "tooltip": "No contributions on 2026-04-15"
           },
           {
             "date": "2026-04-16",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on April 16th."
+            "tooltip": "No contributions on 2026-04-16"
           },
           {
             "date": "2026-04-17",
             "count": 1,
             "level": 1,
-            "tooltip": "1 contribution on April 17th."
+            "tooltip": "1 contribution on 2026-04-17"
           },
           {
             "date": "2026-04-18",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on April 18th."
+            "tooltip": "No contributions on 2026-04-18"
           }
         ]
       },
@@ -1252,43 +793,43 @@
             "date": "2026-04-19",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on April 19th."
+            "tooltip": "No contributions on 2026-04-19"
           },
           {
             "date": "2026-04-20",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on April 20th."
+            "tooltip": "No contributions on 2026-04-20"
           },
           {
             "date": "2026-04-21",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on April 21st."
+            "tooltip": "No contributions on 2026-04-21"
           },
           {
             "date": "2026-04-22",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on April 22nd."
+            "tooltip": "No contributions on 2026-04-22"
           },
           {
             "date": "2026-04-23",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on April 23rd."
+            "tooltip": "No contributions on 2026-04-23"
           },
           {
             "date": "2026-04-24",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on April 24th."
+            "tooltip": "No contributions on 2026-04-24"
           },
           {
             "date": "2026-04-25",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on April 25th."
+            "tooltip": "No contributions on 2026-04-25"
           }
         ]
       },
@@ -1298,43 +839,43 @@
             "date": "2026-04-26",
             "count": 2,
             "level": 1,
-            "tooltip": "2 contributions on April 26th."
+            "tooltip": "2 contributions on 2026-04-26"
           },
           {
             "date": "2026-04-27",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on April 27th."
+            "tooltip": "No contributions on 2026-04-27"
           },
           {
             "date": "2026-04-28",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on April 28th."
+            "tooltip": "No contributions on 2026-04-28"
           },
           {
             "date": "2026-04-29",
             "count": 1,
             "level": 1,
-            "tooltip": "1 contribution on April 29th."
+            "tooltip": "1 contribution on 2026-04-29"
           },
           {
             "date": "2026-04-30",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on April 30th."
+            "tooltip": "No contributions on 2026-04-30"
           },
           {
             "date": "2026-05-01",
             "count": 5,
             "level": 2,
-            "tooltip": "5 contributions on May 1st."
+            "tooltip": "5 contributions on 2026-05-01"
           },
           {
             "date": "2026-05-02",
             "count": 5,
             "level": 2,
-            "tooltip": "5 contributions on May 2nd."
+            "tooltip": "5 contributions on 2026-05-02"
           }
         ]
       },
@@ -1344,43 +885,43 @@
             "date": "2026-05-03",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on May 3rd."
+            "tooltip": "No contributions on 2026-05-03"
           },
           {
             "date": "2026-05-04",
             "count": 4,
             "level": 1,
-            "tooltip": "4 contributions on May 4th."
+            "tooltip": "4 contributions on 2026-05-04"
           },
           {
             "date": "2026-05-05",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on May 5th."
+            "tooltip": "No contributions on 2026-05-05"
           },
           {
             "date": "2026-05-06",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on May 6th."
+            "tooltip": "No contributions on 2026-05-06"
           },
           {
             "date": "2026-05-07",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on May 7th."
+            "tooltip": "No contributions on 2026-05-07"
           },
           {
             "date": "2026-05-08",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on May 8th."
+            "tooltip": "No contributions on 2026-05-08"
           },
           {
             "date": "2026-05-09",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on May 9th."
+            "tooltip": "No contributions on 2026-05-09"
           }
         ]
       },
@@ -1390,43 +931,43 @@
             "date": "2026-05-10",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on May 10th."
+            "tooltip": "No contributions on 2026-05-10"
           },
           {
             "date": "2026-05-11",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on May 11th."
+            "tooltip": "No contributions on 2026-05-11"
           },
           {
             "date": "2026-05-12",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on May 12th."
+            "tooltip": "No contributions on 2026-05-12"
           },
           {
             "date": "2026-05-13",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on May 13th."
+            "tooltip": "No contributions on 2026-05-13"
           },
           {
             "date": "2026-05-14",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on May 14th."
+            "tooltip": "No contributions on 2026-05-14"
           },
           {
             "date": "2026-05-15",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on May 15th."
+            "tooltip": "No contributions on 2026-05-15"
           },
           {
             "date": "2026-05-16",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on May 16th."
+            "tooltip": "No contributions on 2026-05-16"
           }
         ]
       },
@@ -1436,43 +977,43 @@
             "date": "2026-05-17",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on May 17th."
+            "tooltip": "No contributions on 2026-05-17"
           },
           {
             "date": "2026-05-18",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on May 18th."
+            "tooltip": "No contributions on 2026-05-18"
           },
           {
             "date": "2026-05-19",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on May 19th."
+            "tooltip": "No contributions on 2026-05-19"
           },
           {
             "date": "2026-05-20",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on May 20th."
+            "tooltip": "No contributions on 2026-05-20"
           },
           {
             "date": "2026-05-21",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on May 21st."
+            "tooltip": "No contributions on 2026-05-21"
           },
           {
             "date": "2026-05-22",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on May 22nd."
+            "tooltip": "No contributions on 2026-05-22"
           },
           {
             "date": "2026-05-23",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on May 23rd."
+            "tooltip": "No contributions on 2026-05-23"
           }
         ]
       },
@@ -1482,43 +1023,43 @@
             "date": "2026-05-24",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on May 24th."
+            "tooltip": "No contributions on 2026-05-24"
           },
           {
             "date": "2026-05-25",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on May 25th."
+            "tooltip": "No contributions on 2026-05-25"
           },
           {
             "date": "2026-05-26",
             "count": 3,
             "level": 1,
-            "tooltip": "3 contributions on May 26th."
+            "tooltip": "3 contributions on 2026-05-26"
           },
           {
             "date": "2026-05-27",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on May 27th."
+            "tooltip": "No contributions on 2026-05-27"
           },
           {
             "date": "2026-05-28",
             "count": 9,
             "level": 2,
-            "tooltip": "9 contributions on May 28th."
+            "tooltip": "9 contributions on 2026-05-28"
           },
           {
             "date": "2026-05-29",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on May 29th."
+            "tooltip": "No contributions on 2026-05-29"
           },
           {
             "date": "2026-05-30",
             "count": 19,
             "level": 4,
-            "tooltip": "19 contributions on May 30th."
+            "tooltip": "19 contributions on 2026-05-30"
           }
         ]
       },
@@ -1528,43 +1069,43 @@
             "date": "2026-05-31",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on May 31st."
+            "tooltip": "No contributions on 2026-05-31"
           },
           {
             "date": "2026-06-01",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on June 1st."
+            "tooltip": "No contributions on 2026-06-01"
           },
           {
             "date": "2026-06-02",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on June 2nd."
+            "tooltip": "No contributions on 2026-06-02"
           },
           {
             "date": "2026-06-03",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on June 3rd."
+            "tooltip": "No contributions on 2026-06-03"
           },
           {
             "date": "2026-06-04",
             "count": 3,
             "level": 1,
-            "tooltip": "3 contributions on June 4th."
+            "tooltip": "3 contributions on 2026-06-04"
           },
           {
             "date": "2026-06-05",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on June 5th."
+            "tooltip": "No contributions on 2026-06-05"
           },
           {
             "date": "2026-06-06",
             "count": 29,
             "level": 4,
-            "tooltip": "29 contributions on June 6th."
+            "tooltip": "29 contributions on 2026-06-06"
           }
         ]
       },
@@ -1574,43 +1115,43 @@
             "date": "2026-06-07",
             "count": 6,
             "level": 2,
-            "tooltip": "6 contributions on June 7th."
+            "tooltip": "6 contributions on 2026-06-07"
           },
           {
             "date": "2026-06-08",
             "count": 1,
             "level": 1,
-            "tooltip": "1 contribution on June 8th."
+            "tooltip": "1 contribution on 2026-06-08"
           },
           {
             "date": "2026-06-09",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on June 9th."
+            "tooltip": "No contributions on 2026-06-09"
           },
           {
             "date": "2026-06-10",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on June 10th."
+            "tooltip": "No contributions on 2026-06-10"
           },
           {
             "date": "2026-06-11",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on June 11th."
+            "tooltip": "No contributions on 2026-06-11"
           },
           {
             "date": "2026-06-12",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on June 12th."
+            "tooltip": "No contributions on 2026-06-12"
           },
           {
             "date": "2026-06-13",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on June 13th."
+            "tooltip": "No contributions on 2026-06-13"
           }
         ]
       },
@@ -1620,43 +1161,43 @@
             "date": "2026-06-14",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on June 14th."
+            "tooltip": "No contributions on 2026-06-14"
           },
           {
             "date": "2026-06-15",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on June 15th."
+            "tooltip": "No contributions on 2026-06-15"
           },
           {
             "date": "2026-06-16",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on June 16th."
+            "tooltip": "No contributions on 2026-06-16"
           },
           {
             "date": "2026-06-17",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on June 17th."
+            "tooltip": "No contributions on 2026-06-17"
           },
           {
             "date": "2026-06-18",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on June 18th."
+            "tooltip": "No contributions on 2026-06-18"
           },
           {
             "date": "2026-06-19",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on June 19th."
+            "tooltip": "No contributions on 2026-06-19"
           },
           {
             "date": "2026-06-20",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on June 20th."
+            "tooltip": "No contributions on 2026-06-20"
           }
         ]
       },
@@ -1666,43 +1207,43 @@
             "date": "2026-06-21",
             "count": 1,
             "level": 1,
-            "tooltip": "1 contribution on June 21st."
+            "tooltip": "1 contribution on 2026-06-21"
           },
           {
             "date": "2026-06-22",
             "count": 7,
             "level": 2,
-            "tooltip": "7 contributions on June 22nd."
+            "tooltip": "7 contributions on 2026-06-22"
           },
           {
             "date": "2026-06-23",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on June 23rd."
+            "tooltip": "No contributions on 2026-06-23"
           },
           {
             "date": "2026-06-24",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on June 24th."
+            "tooltip": "No contributions on 2026-06-24"
           },
           {
             "date": "2026-06-25",
             "count": 3,
             "level": 1,
-            "tooltip": "3 contributions on June 25th."
+            "tooltip": "3 contributions on 2026-06-25"
           },
           {
             "date": "2026-06-26",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on June 26th."
+            "tooltip": "No contributions on 2026-06-26"
           },
           {
             "date": "2026-06-27",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on June 27th."
+            "tooltip": "No contributions on 2026-06-27"
           }
         ]
       },
@@ -1712,43 +1253,43 @@
             "date": "2026-06-28",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on June 28th."
+            "tooltip": "No contributions on 2026-06-28"
           },
           {
             "date": "2026-06-29",
             "count": 6,
             "level": 2,
-            "tooltip": "6 contributions on June 29th."
+            "tooltip": "6 contributions on 2026-06-29"
           },
           {
             "date": "2026-06-30",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on June 30th."
+            "tooltip": "No contributions on 2026-06-30"
           },
           {
             "date": "2026-07-01",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 1st."
+            "tooltip": "No contributions on 2026-07-01"
           },
           {
             "date": "2026-07-02",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 2nd."
+            "tooltip": "No contributions on 2026-07-02"
           },
           {
             "date": "2026-07-03",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 3rd."
+            "tooltip": "No contributions on 2026-07-03"
           },
           {
             "date": "2026-07-04",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 4th."
+            "tooltip": "No contributions on 2026-07-04"
           }
         ]
       },
@@ -1758,43 +1299,43 @@
             "date": "2026-07-05",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 5th."
+            "tooltip": "No contributions on 2026-07-05"
           },
           {
             "date": "2026-07-06",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 6th."
+            "tooltip": "No contributions on 2026-07-06"
           },
           {
             "date": "2026-07-07",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 7th."
+            "tooltip": "No contributions on 2026-07-07"
           },
           {
             "date": "2026-07-08",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 8th."
+            "tooltip": "No contributions on 2026-07-08"
           },
           {
             "date": "2026-07-09",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 9th."
+            "tooltip": "No contributions on 2026-07-09"
           },
           {
             "date": "2026-07-10",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 10th."
+            "tooltip": "No contributions on 2026-07-10"
           },
           {
             "date": "2026-07-11",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 11th."
+            "tooltip": "No contributions on 2026-07-11"
           }
         ]
       },
@@ -1804,43 +1345,43 @@
             "date": "2026-07-12",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 12th."
+            "tooltip": "No contributions on 2026-07-12"
           },
           {
             "date": "2026-07-13",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 13th."
+            "tooltip": "No contributions on 2026-07-13"
           },
           {
             "date": "2026-07-14",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 14th."
+            "tooltip": "No contributions on 2026-07-14"
           },
           {
             "date": "2026-07-15",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 15th."
+            "tooltip": "No contributions on 2026-07-15"
           },
           {
             "date": "2026-07-16",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 16th."
+            "tooltip": "No contributions on 2026-07-16"
           },
           {
             "date": "2026-07-17",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 17th."
+            "tooltip": "No contributions on 2026-07-17"
           },
           {
             "date": "2026-07-18",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 18th."
+            "tooltip": "No contributions on 2026-07-18"
           }
         ]
       },
@@ -1850,43 +1391,43 @@
             "date": "2026-07-19",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 19th."
+            "tooltip": "No contributions on 2026-07-19"
           },
           {
             "date": "2026-07-20",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 20th."
+            "tooltip": "No contributions on 2026-07-20"
           },
           {
             "date": "2026-07-21",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 21st."
+            "tooltip": "No contributions on 2026-07-21"
           },
           {
             "date": "2026-07-22",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 22nd."
+            "tooltip": "No contributions on 2026-07-22"
           },
           {
             "date": "2026-07-23",
             "count": 3,
             "level": 1,
-            "tooltip": "3 contributions on July 23rd."
+            "tooltip": "3 contributions on 2026-07-23"
           },
           {
             "date": "2026-07-24",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 24th."
+            "tooltip": "No contributions on 2026-07-24"
           },
           {
             "date": "2026-07-25",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 25th."
+            "tooltip": "No contributions on 2026-07-25"
           }
         ]
       },
@@ -1896,43 +1437,43 @@
             "date": "2026-07-26",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 26th."
+            "tooltip": "No contributions on 2026-07-26"
           },
           {
             "date": "2026-07-27",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 27th."
+            "tooltip": "No contributions on 2026-07-27"
           },
           {
             "date": "2026-07-28",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 28th."
+            "tooltip": "No contributions on 2026-07-28"
           },
           {
             "date": "2026-07-29",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 29th."
+            "tooltip": "No contributions on 2026-07-29"
           },
           {
             "date": "2026-07-30",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 30th."
+            "tooltip": "No contributions on 2026-07-30"
           },
           {
             "date": "2026-07-31",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on July 31st."
+            "tooltip": "No contributions on 2026-07-31"
           },
           {
             "date": "2026-08-01",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on August 1st."
+            "tooltip": "No contributions on 2026-08-01"
           }
         ]
       },
@@ -1942,43 +1483,43 @@
             "date": "2026-08-02",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on August 2nd."
+            "tooltip": "No contributions on 2026-08-02"
           },
           {
             "date": "2026-08-03",
             "count": 6,
             "level": 2,
-            "tooltip": "6 contributions on August 3rd."
+            "tooltip": "6 contributions on 2026-08-03"
           },
           {
             "date": "2026-08-04",
             "count": 5,
             "level": 2,
-            "tooltip": "5 contributions on August 4th."
+            "tooltip": "5 contributions on 2026-08-04"
           },
           {
             "date": "2026-08-05",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on August 5th."
+            "tooltip": "No contributions on 2026-08-05"
           },
           {
             "date": "2026-08-06",
             "count": 3,
             "level": 1,
-            "tooltip": "3 contributions on August 6th."
+            "tooltip": "3 contributions on 2026-08-06"
           },
           {
             "date": "2026-08-07",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on August 7th."
+            "tooltip": "No contributions on 2026-08-07"
           },
           {
             "date": "2026-08-08",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on August 8th."
+            "tooltip": "No contributions on 2026-08-08"
           }
         ]
       },
@@ -1988,43 +1529,43 @@
             "date": "2026-08-09",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on August 9th."
+            "tooltip": "No contributions on 2026-08-09"
           },
           {
             "date": "2026-08-10",
             "count": 10,
             "level": 3,
-            "tooltip": "10 contributions on August 10th."
+            "tooltip": "10 contributions on 2026-08-10"
           },
           {
             "date": "2026-08-11",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on August 11th."
+            "tooltip": "No contributions on 2026-08-11"
           },
           {
             "date": "2026-08-12",
             "count": 1,
             "level": 1,
-            "tooltip": "1 contribution on August 12th."
+            "tooltip": "1 contribution on 2026-08-12"
           },
           {
             "date": "2026-08-13",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on August 13th."
+            "tooltip": "No contributions on 2026-08-13"
           },
           {
             "date": "2026-08-14",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on August 14th."
+            "tooltip": "No contributions on 2026-08-14"
           },
           {
             "date": "2026-08-15",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on August 15th."
+            "tooltip": "No contributions on 2026-08-15"
           }
         ]
       },
@@ -2034,43 +1575,43 @@
             "date": "2026-08-16",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on August 16th."
+            "tooltip": "No contributions on 2026-08-16"
           },
           {
             "date": "2026-08-17",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on August 17th."
+            "tooltip": "No contributions on 2026-08-17"
           },
           {
             "date": "2026-08-18",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on August 18th."
+            "tooltip": "No contributions on 2026-08-18"
           },
           {
             "date": "2026-08-19",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on August 19th."
+            "tooltip": "No contributions on 2026-08-19"
           },
           {
             "date": "2026-08-20",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on August 20th."
+            "tooltip": "No contributions on 2026-08-20"
           },
           {
             "date": "2026-08-21",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on August 21st."
+            "tooltip": "No contributions on 2026-08-21"
           },
           {
             "date": "2026-08-22",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on August 22nd."
+            "tooltip": "No contributions on 2026-08-22"
           }
         ]
       },
@@ -2080,43 +1621,43 @@
             "date": "2026-08-23",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on August 23rd."
+            "tooltip": "No contributions on 2026-08-23"
           },
           {
             "date": "2026-08-24",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on August 24th."
+            "tooltip": "No contributions on 2026-08-24"
           },
           {
             "date": "2026-08-25",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on August 25th."
+            "tooltip": "No contributions on 2026-08-25"
           },
           {
             "date": "2026-08-26",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on August 26th."
+            "tooltip": "No contributions on 2026-08-26"
           },
           {
             "date": "2026-08-27",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on August 27th."
+            "tooltip": "No contributions on 2026-08-27"
           },
           {
             "date": "2026-08-28",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on August 28th."
+            "tooltip": "No contributions on 2026-08-28"
           },
           {
             "date": "2026-08-29",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on August 29th."
+            "tooltip": "No contributions on 2026-08-29"
           }
         ]
       },
@@ -2126,43 +1667,43 @@
             "date": "2026-08-30",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on August 30th."
+            "tooltip": "No contributions on 2026-08-30"
           },
           {
             "date": "2026-08-31",
             "count": 3,
             "level": 1,
-            "tooltip": "3 contributions on August 31st."
+            "tooltip": "3 contributions on 2026-08-31"
           },
           {
             "date": "2026-09-01",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on September 1st."
+            "tooltip": "No contributions on 2026-09-01"
           },
           {
             "date": "2026-09-02",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on September 2nd."
+            "tooltip": "No contributions on 2026-09-02"
           },
           {
             "date": "2026-09-03",
             "count": 14,
             "level": 4,
-            "tooltip": "14 contributions on September 3rd."
+            "tooltip": "14 contributions on 2026-09-03"
           },
           {
             "date": "2026-09-04",
             "count": 18,
             "level": 4,
-            "tooltip": "18 contributions on September 4th."
+            "tooltip": "18 contributions on 2026-09-04"
           },
           {
             "date": "2026-09-05",
             "count": 1,
             "level": 1,
-            "tooltip": "1 contribution on September 5th."
+            "tooltip": "1 contribution on 2026-09-05"
           }
         ]
       },
@@ -2172,43 +1713,43 @@
             "date": "2026-09-06",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on September 6th."
+            "tooltip": "No contributions on 2026-09-06"
           },
           {
             "date": "2026-09-07",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on September 7th."
+            "tooltip": "No contributions on 2026-09-07"
           },
           {
             "date": "2026-09-08",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on September 8th."
+            "tooltip": "No contributions on 2026-09-08"
           },
           {
             "date": "2026-09-09",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on September 9th."
+            "tooltip": "No contributions on 2026-09-09"
           },
           {
             "date": "2026-09-10",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on September 10th."
+            "tooltip": "No contributions on 2026-09-10"
           },
           {
             "date": "2026-09-11",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on September 11th."
+            "tooltip": "No contributions on 2026-09-11"
           },
           {
             "date": "2026-09-12",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on September 12th."
+            "tooltip": "No contributions on 2026-09-12"
           }
         ]
       },
@@ -2218,43 +1759,43 @@
             "date": "2026-09-13",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on September 13th."
+            "tooltip": "No contributions on 2026-09-13"
           },
           {
             "date": "2026-09-14",
             "count": 3,
             "level": 1,
-            "tooltip": "3 contributions on September 14th."
+            "tooltip": "3 contributions on 2026-09-14"
           },
           {
             "date": "2026-09-15",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on September 15th."
+            "tooltip": "No contributions on 2026-09-15"
           },
           {
             "date": "2026-09-16",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on September 16th."
+            "tooltip": "No contributions on 2026-09-16"
           },
           {
             "date": "2026-09-17",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on September 17th."
+            "tooltip": "No contributions on 2026-09-17"
           },
           {
             "date": "2026-09-18",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on September 18th."
+            "tooltip": "No contributions on 2026-09-18"
           },
           {
             "date": "2026-09-19",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on September 19th."
+            "tooltip": "No contributions on 2026-09-19"
           }
         ]
       },
@@ -2264,43 +1805,43 @@
             "date": "2026-09-20",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on September 20th."
+            "tooltip": "No contributions on 2026-09-20"
           },
           {
             "date": "2026-09-21",
             "count": 2,
             "level": 1,
-            "tooltip": "2 contributions on September 21st."
+            "tooltip": "2 contributions on 2026-09-21"
           },
           {
             "date": "2026-09-22",
             "count": 3,
             "level": 1,
-            "tooltip": "3 contributions on September 22nd."
+            "tooltip": "3 contributions on 2026-09-22"
           },
           {
             "date": "2026-09-23",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on September 23rd."
+            "tooltip": "No contributions on 2026-09-23"
           },
           {
             "date": "2026-09-24",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on September 24th."
+            "tooltip": "No contributions on 2026-09-24"
           },
           {
             "date": "2026-09-25",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on September 25th."
+            "tooltip": "No contributions on 2026-09-25"
           },
           {
             "date": "2026-09-26",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on September 26th."
+            "tooltip": "No contributions on 2026-09-26"
           }
         ]
       },
@@ -2310,43 +1851,43 @@
             "date": "2026-09-27",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on September 27th."
+            "tooltip": "No contributions on 2026-09-27"
           },
           {
             "date": "2026-09-28",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on September 28th."
+            "tooltip": "No contributions on 2026-09-28"
           },
           {
             "date": "2026-09-29",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on September 29th."
+            "tooltip": "No contributions on 2026-09-29"
           },
           {
             "date": "2026-09-30",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on September 30th."
+            "tooltip": "No contributions on 2026-09-30"
           },
           {
             "date": "2026-10-01",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on October 1st."
+            "tooltip": "No contributions on 2026-10-01"
           },
           {
             "date": "2026-10-02",
             "count": 1,
             "level": 1,
-            "tooltip": "1 contribution on October 2nd."
+            "tooltip": "1 contribution on 2026-10-02"
           },
           {
             "date": "2026-10-03",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on October 3rd."
+            "tooltip": "No contributions on 2026-10-03"
           }
         ]
       },
@@ -2356,43 +1897,43 @@
             "date": "2026-10-04",
             "count": 1,
             "level": 1,
-            "tooltip": "1 contribution on October 4th."
+            "tooltip": "1 contribution on 2026-10-04"
           },
           {
             "date": "2026-10-05",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on October 5th."
+            "tooltip": "No contributions on 2026-10-05"
           },
           {
             "date": "2026-10-06",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on October 6th."
+            "tooltip": "No contributions on 2026-10-06"
           },
           {
             "date": "2026-10-07",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on October 7th."
+            "tooltip": "No contributions on 2026-10-07"
           },
           {
             "date": "2026-10-08",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on October 8th."
+            "tooltip": "No contributions on 2026-10-08"
           },
           {
             "date": "2026-10-09",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on October 9th."
+            "tooltip": "No contributions on 2026-10-09"
           },
           {
             "date": "2026-10-10",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on October 10th."
+            "tooltip": "No contributions on 2026-10-10"
           }
         ]
       },
@@ -2402,44 +1943,484 @@
             "date": "2026-10-11",
             "count": 1,
             "level": 1,
-            "tooltip": "1 contribution on October 11th."
+            "tooltip": "1 contribution on 2026-10-11"
           },
           {
             "date": "2026-10-12",
             "count": 1,
             "level": 1,
-            "tooltip": "1 contribution on October 12th."
+            "tooltip": "1 contribution on 2026-10-12"
           },
           {
             "date": "2026-10-13",
             "count": 2,
             "level": 1,
-            "tooltip": "2 contributions on October 13th."
+            "tooltip": "2 contributions on 2026-10-13"
           },
           {
             "date": "2026-10-14",
             "count": 10,
             "level": 3,
-            "tooltip": "10 contributions on October 14th."
+            "tooltip": "10 contributions on 2026-10-14"
           },
           {
             "date": "2026-10-15",
             "count": 17,
             "level": 4,
-            "tooltip": "17 contributions on October 15th."
+            "tooltip": "17 contributions on 2026-10-15"
           },
           {
             "date": "2026-10-16",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on October 16th."
+            "tooltip": "No contributions on 2026-10-16"
           },
           {
             "date": "2026-10-17",
+            "count": 12,
+            "level": 3,
+            "tooltip": "12 contributions on 2026-10-17"
+          }
+        ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-10-18",
+            "count": 1,
+            "level": 1,
+            "tooltip": "1 contribution on 2026-10-18"
+          },
+          {
+            "date": "2026-10-19",
             "count": 0,
             "level": 0,
-            "tooltip": "No contributions on 2026-10-17"
+            "tooltip": "No contributions on 2026-10-19"
+          },
+          {
+            "date": "2026-10-20",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-10-20"
+          },
+          {
+            "date": "2026-10-21",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-10-21"
+          },
+          {
+            "date": "2026-10-22",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-10-22"
+          },
+          {
+            "date": "2026-10-23",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-10-23"
+          },
+          {
+            "date": "2026-10-24",
+            "count": 1,
+            "level": 1,
+            "tooltip": "1 contribution on 2026-10-24"
           }
+        ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-10-25",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-10-25"
+          },
+          {
+            "date": "2026-10-26",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-10-26"
+          },
+          {
+            "date": "2026-10-27",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-10-27"
+          },
+          {
+            "date": "2026-10-28",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-10-28"
+          },
+          {
+            "date": "2026-10-29",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-10-29"
+          },
+          {
+            "date": "2026-10-30",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-10-30"
+          },
+          {
+            "date": "2026-10-31",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-10-31"
+          }
+        ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-11-01",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-01"
+          },
+          {
+            "date": "2026-11-02",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-02"
+          },
+          {
+            "date": "2026-11-03",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-03"
+          },
+          {
+            "date": "2026-11-04",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-04"
+          },
+          {
+            "date": "2026-11-05",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-05"
+          },
+          {
+            "date": "2026-11-06",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-06"
+          },
+          {
+            "date": "2026-11-07",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-07"
+          }
+        ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-11-08",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-08"
+          },
+          {
+            "date": "2026-11-09",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-09"
+          },
+          {
+            "date": "2026-11-10",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-10"
+          },
+          {
+            "date": "2026-11-11",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-11"
+          },
+          {
+            "date": "2026-11-12",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-12"
+          },
+          {
+            "date": "2026-11-13",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-13"
+          },
+          {
+            "date": "2026-11-14",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-14"
+          }
+        ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-11-15",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-15"
+          },
+          {
+            "date": "2026-11-16",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-16"
+          },
+          {
+            "date": "2026-11-17",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-17"
+          },
+          {
+            "date": "2026-11-18",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-18"
+          },
+          {
+            "date": "2026-11-19",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-19"
+          },
+          {
+            "date": "2026-11-20",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-20"
+          },
+          {
+            "date": "2026-11-21",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-21"
+          }
+        ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-11-22",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-22"
+          },
+          {
+            "date": "2026-11-23",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-23"
+          },
+          {
+            "date": "2026-11-24",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-24"
+          },
+          {
+            "date": "2026-11-25",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-25"
+          },
+          {
+            "date": "2026-11-26",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-26"
+          },
+          {
+            "date": "2026-11-27",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-27"
+          },
+          {
+            "date": "2026-11-28",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-28"
+          }
+        ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-11-29",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-29"
+          },
+          {
+            "date": "2026-11-30",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-11-30"
+          },
+          {
+            "date": "2026-12-01",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-12-01"
+          },
+          {
+            "date": "2026-12-02",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-12-02"
+          },
+          {
+            "date": "2026-12-03",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-12-03"
+          },
+          {
+            "date": "2026-12-04",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-12-04"
+          },
+          {
+            "date": "2026-12-05",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-12-05"
+          }
+        ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-12-06",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-12-06"
+          },
+          {
+            "date": "2026-12-07",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-12-07"
+          },
+          {
+            "date": "2026-12-08",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-12-08"
+          },
+          {
+            "date": "2026-12-09",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-12-09"
+          },
+          {
+            "date": "2026-12-10",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-12-10"
+          },
+          {
+            "date": "2026-12-11",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-12-11"
+          },
+          {
+            "date": "2026-12-12",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-12-12"
+          }
+        ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-12-13",
+            "count": 1,
+            "level": 1,
+            "tooltip": "1 contribution on 2026-12-13"
+          },
+          {
+            "date": "2026-12-14",
+            "count": 1,
+            "level": 1,
+            "tooltip": "1 contribution on 2026-12-14"
+          },
+          {
+            "date": "2026-12-15",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-12-15"
+          },
+          {
+            "date": "2026-12-16",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-12-16"
+          },
+          {
+            "date": "2026-12-17",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-12-17"
+          },
+          {
+            "date": "2026-12-18",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-12-18"
+          },
+          {
+            "date": "2026-12-19",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-12-19"
+          }
+        ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-12-20",
+            "count": 2,
+            "level": 1,
+            "tooltip": "2 contributions on 2026-12-20"
+          },
+          {
+            "date": "2026-12-21",
+            "count": 1,
+            "level": 1,
+            "tooltip": "1 contribution on 2026-12-21"
+          },
+          {
+            "date": "2026-12-22",
+            "count": 0,
+            "level": 0,
+            "tooltip": "No contributions on 2026-12-22"
+          },
+          null,
+          null,
+          null,
+          null
         ]
       }
     ],
@@ -2447,39 +2428,30 @@
       "2026",
       "2025"
     ],
-    "updatedAt": "2026-10-16T20:35:47.596Z"
+    "updatedAt": "2026-12-22T06:06:05.585Z"
   },
   "leetcode": {
     "username": "f5oMCKlfVr",
     "realName": "Arun Karthick P",
-    "totalSolved": 18,
-    "totalProblems": 4082,
-    "easySolved": 11,
-    "easyTotal": 971,
-    "mediumSolved": 6,
-    "mediumTotal": 2128,
-    "hardSolved": 1,
-    "hardTotal": 983,
+    "totalSolved": 41,
+    "totalProblems": 4151,
+    "easySolved": 29,
+    "easyTotal": 982,
+    "mediumSolved": 9,
+    "mediumTotal": 2166,
+    "hardSolved": 3,
+    "hardTotal": 1003,
     "attempting": 0,
-    "ranking": 4788736,
-    "updatedAt": "2026-10-13T21:20:41.117Z"
+    "ranking": 3224429,
+    "updatedAt": "2026-12-22T06:47:02.222Z"
   },
   "hackerrank": {
     "username": "arunp061106",
     "name": "Arun Karthick.P",
-    "problemsSolved": 62,
+    "problemsSolved": 67,
     "badgesCount": 3,
     "stars": 5,
     "skills": [
-      {
-        "name": "SQL",
-        "solved": 58,
-        "totalChallenges": 58,
-        "stars": 5,
-        "totalStars": 5,
-        "points": 1130,
-        "level": 3
-      },
       {
         "name": "Problem Solving",
         "solved": 2,
@@ -2491,12 +2463,21 @@
       },
       {
         "name": "Python",
-        "solved": 2,
+        "solved": 7,
         "totalChallenges": 115,
-        "stars": 0,
+        "stars": 2,
         "totalStars": 5,
-        "points": 15,
-        "level": 0
+        "points": 75,
+        "level": 1
+      },
+      {
+        "name": "SQL",
+        "solved": 58,
+        "totalChallenges": 58,
+        "stars": 5,
+        "totalStars": 5,
+        "points": 1130,
+        "level": 3
       }
     ],
     "certificates": [
@@ -2506,9 +2487,9 @@
         "level": "Advanced"
       }
     ],
-    "updatedAt": "2026-10-13T21:20:41.117Z"
+    "updatedAt": "2026-12-22T06:47:02.083Z"
   },
-  "updatedAt": "2026-10-16T20:35:48.312Z",
+  "updatedAt": "2026-10-18T16:39:35.682Z",
   "starredRepositories": [
     {
       "name": "SYNAPSE",
@@ -2553,11 +2534,21 @@
   ],
   "githubActivity": {
     "username": "arunp061106",
-    "publicRepos": 25,
-    "totalCommits": 202,
-    "activeDays": 44,
+    "publicRepos": 30,
+    "totalCommits": 216,
+    "activeDays": 50,
     "starredRepositories": [
       {
+        "name": "ir-iwqms",
+        "fullName": "Madhan22454/ir-iwqms",
+        "owner": "Madhan22454",
+        "description": "GitHub starred repository.",
+        "language": "TypeScript",
+        "stars": 1,
+        "forks": 0,
+        "url": "https://github.com/Madhan22454/ir-iwqms"
+      },
+      {
         "name": "SYNAPSE",
         "fullName": "arunp061106/SYNAPSE",
         "owner": "arunp061106",
@@ -2591,49 +2582,7 @@
         "name": "kaggle-s6e10-airline-satisfaction",
         "fullName": "arunp061106/kaggle-s6e10-airline-satisfaction",
         "owner": "arunp061106",
-        "description": "Dual rank-anchor stacking champion, blend evaluations, sanitized pipelines, and research documentation for Kaggle S6E10.",
-        "language": "Python",
-        "stars": 1,
-        "forks": 0,
-        "url": "https://github.com/arunp061106/kaggle-s6e10-airline-satisfaction"
-      }
-    ],
-    "repositories": [
-      {
-        "name": "SYNAPSE",
-        "fullName": "arunp061106/SYNAPSE",
-        "owner": "arunp061106",
-        "description": "Synthetic Data Intelligence Platform",
-        "language": "Python",
-        "stars": 1,
-        "forks": 0,
-        "url": "https://github.com/arunp061106/SYNAPSE"
-      },
-      {
-        "name": "Sentiment-Scope",
-        "fullName": "arunp061106/Sentiment-Scope",
-        "owner": "arunp061106",
-        "description": " Live social media sentiment analysis dashboard — 732 posts across Twitter, Instagram & Facebook | DND Data nDreads 2026",
-        "language": "JavaScript",
-        "stars": 1,
-        "forks": 0,
-        "url": "https://github.com/arunp061106/Sentiment-Scope"
-      },
-      {
-        "name": "tata-ipl-green-initiative",
-        "fullName": "arunp061106/tata-ipl-green-initiative",
-        "owner": "arunp061106",
-        "description": "🌍 Python/Streamlit dashboard analyzing the environmental sustainability of the TATA IPL Green Dot Ball Initiative. Featuring full ETL pipelines, ball-by-ball Cricsheet parsing, and ML-based dot ball predictions.      • cricket-analytics   • ipl-sustainability  • green-initiative  • data-science    • streamlit-dashboard  • python   • ml  • tata-ipl",
-        "language": "Python",
-        "stars": 1,
-        "forks": 0,
-        "url": "https://github.com/arunp061106/tata-ipl-green-initiative"
-      },
-      {
-        "name": "kaggle-s6e10-airline-satisfaction",
-        "fullName": "arunp061106/kaggle-s6e10-airline-satisfaction",
-        "owner": "arunp061106",
-        "description": "Dual rank-anchor stacking champion, blend evaluations, sanitized pipelines, and research documentation for Kaggle S6E10.",
+        "description": "GitHub starred repository.",
         "language": "Python",
         "stars": 1,
         "forks": 0,
@@ -2642,83 +2591,83 @@
     ],
     "recentActivity": [
       {
-        "repo": "data-canvas-26-DF-dashboard",
-        "message": "Fix unstable map pins, eliminate transform jitter, luminous taluk map with ice-white lines, and clean non-overlapping labels",
-        "sha": "93b63cc",
-        "date": "2026-10-15T04:47:43.000+05:30",
-        "url": "https://github.com/arunp061106/data-canvas-26-DF-dashboard/commit/93b63ccc6ec0d613c4ebf8fd5635afdd2659a2ba"
+        "repo": "monexpt",
+        "message": "Initial commit: Monexpt mobile-ready PWA expense and budget tracker",
+        "sha": "1e20661",
+        "date": "2026-12-21T17:37:57Z",
+        "url": "https://github.com/arunp061106/monexpt/commit/1e206619a9f321d07d76d0e75adad1de748f1813"
       },
       {
-        "repo": "data-canvas-26-DF-dashboard",
-        "message": "Relocate telemetry card to horizontal sub-bar above map and enhance taluk boundary lines with high-contrast vectors",
-        "sha": "ce40c10",
-        "date": "2026-10-15T04:31:46.000+05:30",
-        "url": "https://github.com/arunp061106/data-canvas-26-DF-dashboard/commit/ce40c10eab334ce326da874b242f36769fdace18"
+        "repo": "OpsLens-India",
+        "message": "Enable real Text-to-SQL LLM routing, Groq fallback, surface API errors, fix ASC/DESC & crowded synonyms",
+        "sha": "084dc1b",
+        "date": "2026-12-21T03:21:10Z",
+        "url": "https://github.com/arunp061106/OpsLens-India/commit/084dc1b042948f672a92ec672aac9044c5e76997"
       },
       {
-        "repo": "data-canvas-26-DF-dashboard",
-        "message": "Add View Switcher (Pitch Deck vs Detailed Takedown), stable map points with data badges, and top-left HUD docking",
-        "sha": "0576d4d",
-        "date": "2026-10-15T04:23:01.000+05:30",
-        "url": "https://github.com/arunp061106/data-canvas-26-DF-dashboard/commit/0576d4d127c957d9938accbe59ca350497b7ad3c"
+        "repo": "OpsLens-India",
+        "message": "Fix default chart Y-axis picking median_otp_pct instead of days_reported",
+        "sha": "d204ff5",
+        "date": "2026-12-20T17:16:34Z",
+        "url": "https://github.com/arunp061106/OpsLens-India/commit/d204ff5949612caaf9f02b04112e2410324ad65d"
       },
       {
-        "repo": "data-canvas-26-DF-dashboard",
-        "message": "Update title to Catastrophe behind the colours",
-        "sha": "fda5aea",
-        "date": "2026-10-15T04:13:03.000+05:30",
-        "url": "https://github.com/arunp061106/data-canvas-26-DF-dashboard/commit/fda5aea44952ab38e4546f57330d7a31d9213584"
+        "repo": "OpsLens-India",
+        "message": "Replace Railway Procfile with free Render Blueprint and Docker config",
+        "sha": "7f330a4",
+        "date": "2026-12-20T17:04:46Z",
+        "url": "https://github.com/arunp061106/OpsLens-India/commit/7f330a451aa78163754d2d9279b8355a3b8e77bf"
       },
       {
-        "repo": "data-canvas-26-DF-dashboard",
-        "message": "Emergency full rebuild: Bklit UI + Oceanic Hydro-Thermal Telemetry Dashboard",
-        "sha": "c21a842",
-        "date": "2026-10-15T04:09:09.000+05:30",
-        "url": "https://github.com/arunp061106/data-canvas-26-DF-dashboard/commit/c21a842371d0a35a59dcee6f9b1d3b12f374a86b"
+        "repo": "OpsLens-India",
+        "message": "Add Procfile for Railway FastAPI deployment",
+        "sha": "df06435",
+        "date": "2026-12-20T16:54:00Z",
+        "url": "https://github.com/arunp061106/OpsLens-India/commit/df06435e1a0a0047c08c6626f81be33f32dd56f8"
       },
       {
-        "repo": "data-canvas-26-DF-dashboard",
-        "message": "feat: upgrade to kinetic hydro-simulation command center with X-ray cutaway and particle telemetry",
-        "sha": "5558c48",
-        "date": "2026-10-15T03:54:35.000+05:30",
-        "url": "https://github.com/arunp061106/data-canvas-26-DF-dashboard/commit/5558c4880ef10648f0be85dacf7eca204bd79e4f"
+        "repo": "OpsLens-India",
+        "message": "Merge remote initial README",
+        "sha": "32ca156",
+        "date": "2026-12-20T16:48:14Z",
+        "url": "https://github.com/arunp061106/OpsLens-India/commit/32ca156c3dda16176f603e7d9508255b30cd78a0"
       },
       {
-        "repo": "data-canvas-26-DF-dashboard",
-        "message": "feat: complete scratch rebuild of frontend to Linear/Foundry matte-dark pitch deck",
-        "sha": "c962054",
-        "date": "2026-10-15T03:44:39.000+05:30",
-        "url": "https://github.com/arunp061106/data-canvas-26-DF-dashboard/commit/c962054f3844c6621674117f8b9c6cb296e34ef0"
+        "repo": "foodSafeverify",
+        "message": "Use postgresql+psycopg2 driver for Railway DATABASE_URL",
+        "sha": "7cadaf7",
+        "date": "2026-12-13T19:30:28Z",
+        "url": "https://github.com/arunp061106/foodSafeverify/commit/7cadaf781172a228e230dd153d70f9f436f4b21b"
       },
       {
-        "repo": "data-canvas-26-DF-dashboard",
-        "message": "feat: replace Leaflet with two-panel taluk reference map and presentation view",
-        "sha": "f1f9c52",
-        "date": "2026-10-15T03:31:59.000+05:30",
-        "url": "https://github.com/arunp061106/data-canvas-26-DF-dashboard/commit/f1f9c52490d6e3b56e33fe09fb1134577e7b472c"
+        "repo": "foodSafeverify",
+        "message": "Honor Railway PORT in Dockerfile and normalize postgres URL",
+        "sha": "5f8c7f2",
+        "date": "2026-12-13T19:27:28Z",
+        "url": "https://github.com/arunp061106/foodSafeverify/commit/5f8c7f25c7d804dacaa02905f8327216ba289ac1"
       },
       {
-        "repo": "data-canvas-26-DF-dashboard",
-        "message": "feat: complete Monsoon Ink visual theme, OSM dark tiles, May 2024 ground truth, and 40/40/20 weights",
-        "sha": "e26fc79",
-        "date": "2026-10-15T03:14:19.000+05:30",
-        "url": "https://github.com/arunp061106/data-canvas-26-DF-dashboard/commit/e26fc796cca8571ea756bf63844f149b4e677832"
+        "repo": "foodSafeverify",
+        "message": "Merge remote initial commit keeping FoodSafe Verify README",
+        "sha": "1caee1c",
+        "date": "2026-12-13T19:24:17Z",
+        "url": "https://github.com/arunp061106/foodSafeverify/commit/1caee1cec478b49b19a8666749a60f0f4236b802"
       },
       {
-        "repo": "data-canvas-26-DF-dashboard",
-        "message": "feat: add synchronized two-map comparison (2026 Scenario vs 2025 Observed) with El Nino toggle and SentimentScope visual system",
-        "sha": "708cf38",
-        "date": "2026-10-15T03:04:07.000+05:30",
-        "url": "https://github.com/arunp061106/data-canvas-26-DF-dashboard/commit/708cf38d38d7587c44dc9af1bf8fbee8d0763a98"
+        "repo": "foodSafeverify",
+        "message": "Build FoodSafe Verify full-stack app, ML/SHAP checks, tests, Docker, and CI",
+        "sha": "666c7a3",
+        "date": "2026-12-13T19:24:17Z",
+        "url": "https://github.com/arunp061106/foodSafeverify/commit/666c7a33ce60a182480f9cb3d9694bbee52ad5c7"
       }
     ],
     "latestCommit": {
-      "repo": "data-canvas-26-DF-dashboard",
-      "message": "Fix unstable map pins, eliminate transform jitter, luminous taluk map with ice-white lines, and clean non-overlapping labels",
-      "sha": "93b63cc",
-      "date": "2026-10-15T04:47:43.000+05:30",
-      "url": "https://github.com/arunp061106/data-canvas-26-DF-dashboard/commit/93b63ccc6ec0d613c4ebf8fd5635afdd2659a2ba"
+      "repo": "monexpt",
+      "message": "Initial commit: Monexpt mobile-ready PWA expense and budget tracker",
+      "sha": "1e20661",
+      "date": "2026-12-21T17:37:57Z",
+      "url": "https://github.com/arunp061106/monexpt/commit/1e206619a9f321d07d76d0e75adad1de748f1813"
     },
-    "updatedAt": "2026-10-16T20:35:48.312Z"
+    "updatedAt": "2026-12-22T06:06:05.585Z"
   }
 }
