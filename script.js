@@ -159,89 +159,8 @@
   /* ── 3. STATIC IMAGES & STABLE LAYOUT (NO SCROLL PARALLAX JITTER) ── */
   // All images and elements stay firmly stationary without any scroll jitter
 
-  /* ── 4. DYNAMIC HERO ROLE CYCLER & TYPEWRITER ── */
-  const roleEl = document.getElementById('typed-role');
-  const roleLine = document.querySelector('.hero-role-line');
-  if (roleEl) {
-    const roles = [
-      { text: 'Data Analyst', color: '#C084FC', glow: 'rgba(192, 132, 252, 0.65)' },
-      { text: 'Data Engineer', color: '#34D399', glow: 'rgba(52, 211, 153, 0.65)' },
-      { text: 'Developer', color: '#38BDF8', glow: 'rgba(56, 189, 248, 0.65)' }
-    ];
-    let ri = 0;
-    let ci = roles[0].text.length;
-    let del = false;
-    let timerId = null;
-
-    function applyRoleStyle(index) {
-      const item = roles[index % roles.length];
-      roleEl.style.color = item.color;
-      roleEl.style.textShadow = `0 0 18px ${item.glow}`;
-    }
-
-    // Immediately display full initial text on load (NEVER blank!)
-    roleEl.textContent = roles[0].text;
-    applyRoleStyle(0);
-
-    function tick() {
-      const currentRole = roles[ri];
-      applyRoleStyle(ri);
-
-      if (!del) {
-        ci++;
-        roleEl.textContent = currentRole.text.slice(0, ci);
-        if (ci >= currentRole.text.length) {
-          del = true;
-          timerId = setTimeout(tick, 2400);
-          return;
-        }
-        timerId = setTimeout(tick, 75);
-      } else {
-        ci--;
-        roleEl.textContent = currentRole.text.slice(0, Math.max(ci, 0));
-        if (ci <= 0) {
-          del = false;
-          ri = (ri + 1) % roles.length;
-          applyRoleStyle(ri);
-          timerId = setTimeout(tick, 350);
-          return;
-        }
-        timerId = setTimeout(tick, 45);
-      }
-    }
-
-    timerId = setTimeout(() => {
-      del = true;
-      tick();
-    }, 2800);
-
-    function switchTo(idx) {
-      clearTimeout(timerId);
-      del = false;
-      ri = idx % roles.length;
-      ci = roles[ri].text.length;
-      roleEl.textContent = roles[ri].text;
-      applyRoleStyle(ri);
-      timerId = setTimeout(() => {
-        del = true;
-        tick();
-      }, 3000);
-    }
-
-    if (roleLine) {
-      roleLine.style.cursor = 'pointer';
-      roleLine.setAttribute('title', 'Click or hover to switch role');
-      roleLine.addEventListener('click', () => switchTo(ri + 1));
-    }
-
-    document.querySelectorAll('.role-chip, .chip').forEach(chip => {
-      chip.addEventListener('mouseenter', () => {
-        const txt = chip.textContent.trim().toLowerCase();
-        const found = roles.findIndex(r => r.text.toLowerCase() === txt);
-        if (found !== -1) switchTo(found);
-      });
-    });
-  }
+  /* ── 4. FIXED HERO POSITIONING (DATA ANALYST) ── */
+  // Hero role stays fixed as "Data Analyst" per positioning spec.
 
   /* ── 5. SCROLL REVEAL ANIMATIONS ── */
   const reveals = document.querySelectorAll('.reveal');
@@ -443,7 +362,8 @@
       pos:   [485, 290],
       labelDir: 'bottom',
       links: [
-        { l: 'View on GitHub', u: 'https://github.com/arunp061106/OpsLens-India', t: 'p' }
+        { l: 'Live Demo', u: 'https://opslens-india.onrender.com', t: 'p' },
+        { l: 'GitHub Repository', u: 'https://github.com/arunp061106/OpsLens-India', t: 's' }
       ]
     },
     foodsafe: {
@@ -621,9 +541,9 @@
       links: [{ l: 'View on GitHub', u: 'https://github.com/arunp061106/DataforgewebV1', t: 'p' }]
     },
     ngo: {
-      short: 'NGO Tracker',
+      short: 'CivicPulse',
       tier: 'std',
-      title: 'NGO Work Tracker & Reminder System',
+      title: 'CivicPulse — NGO Work Tracker & Reminder System',
       roles: ['developer'],
       domains: ['web', 'product', 'data-eng'],
       summary: 'Dual-architecture React + FastAPI field ops platform with IndexedDB.',
@@ -631,7 +551,10 @@
       tech:  ['React', 'FastAPI', 'Tailwind CSS', 'IndexedDB', 'PostgreSQL', 'Python', 'JavaScript'],
       pos:   [910, 290],
       labelDir: 'top',
-      links: [{ l: 'View on GitHub', u: 'https://github.com/arunp061106/NGO-Work-Tracker-Reminder-System', t: 'p' }]
+      links: [
+        { l: 'Live Demo', u: 'https://ngo-work-tracker-reminder-system.vercel.app', t: 'p' },
+        { l: 'GitHub Repository', u: 'https://github.com/arunp061106/NGO-Work-Tracker-Reminder-System', t: 's' }
+      ]
     },
     lawfirm: {
       short: 'Sri Sai Law',
@@ -2454,18 +2377,14 @@
       }
     }
 
-    /* ── C. RENDER LEETCODE PROGRESS ── */
+    /* ── C. RENDER LEETCODE PROGRESS (COUNTS ONLY — NO TOTALS OR PERCENTAGES) ── */
     function renderLeetCodeDashboard(data) {
       if (!data) return;
 
       const total = data.totalSolved ?? 41;
-      const totalProblems = data.totalProblems ?? 4151;
       const easy = data.easySolved ?? 29;
-      const easyTotal = data.easyTotal ?? 982;
       const med = data.mediumSolved ?? 9;
-      const medTotal = data.mediumTotal ?? 2166;
       const hard = data.hardSolved ?? 3;
-      const hardTotal = data.hardTotal ?? 1003;
 
       if (lastRenderedLcSolved === null || lastRenderedLcSolved !== total) {
         animateCountUp(elLcSolved, total);
@@ -2477,30 +2396,18 @@
       const elContactLc = document.getElementById('contact-lc-label');
       if (elContactLc) elContactLc.textContent = `arunp061106 · ${total} Solved`;
 
-      if (elLcTotal) elLcTotal.textContent = totalProblems;
       if (elLcEasySolved) elLcEasySolved.textContent = easy;
-      if (elLcEasyTotal) elLcEasyTotal.textContent = easyTotal;
       if (elLcMedSolved) elLcMedSolved.textContent = med;
-      if (elLcMedTotal) elLcMedTotal.textContent = medTotal;
       if (elLcHardSolved) elLcHardSolved.textContent = hard;
-      if (elLcHardTotal) elLcHardTotal.textContent = hardTotal;
 
-      const easyPctRaw = (easy / easyTotal) * 100;
-      const medPctRaw = (med / medTotal) * 100;
-      const hardPctRaw = (hard / hardTotal) * 100;
-
-      if (elLcEasyPct) elLcEasyPct.textContent = `${easyPctRaw.toFixed(1)}%`;
-      if (elLcMedPct) elLcMedPct.textContent = `${medPctRaw.toFixed(1)}%`;
-      if (elLcHardPct) elLcHardPct.textContent = `${hardPctRaw.toFixed(1)}%`;
-
-      // Dynamic visual bars scaled smoothly from real solved counts
-      if (elLcEasyBar) elLcEasyBar.style.width = `${Math.min(100, Math.max(easyPctRaw * 4, easy > 0 ? 5 : 0)).toFixed(1)}%`;
-      if (elLcMedBar) elLcMedBar.style.width = `${Math.min(100, Math.max(medPctRaw * 4, med > 0 ? 4 : 0)).toFixed(1)}%`;
-      if (elLcHardBar) elLcHardBar.style.width = `${Math.min(100, Math.max(hardPctRaw * 4, hard > 0 ? 3 : 0)).toFixed(1)}%`;
+      // Bars reflect the user's own share of solved problems (no global total or %)
+      const denom = Math.max(total, 1);
+      if (elLcEasyBar) elLcEasyBar.style.width = `${Math.max((easy / denom) * 100, easy > 0 ? 6 : 0).toFixed(1)}%`;
+      if (elLcMedBar) elLcMedBar.style.width = `${Math.max((med / denom) * 100, med > 0 ? 6 : 0).toFixed(1)}%`;
+      if (elLcHardBar) elLcHardBar.style.width = `${Math.max((hard / denom) * 100, hard > 0 ? 6 : 0).toFixed(1)}%`;
 
       if (elLcRingFill) {
-        // Dynamic ring progress (scaled visibly around current milestone of 100 problems)
-        const visualPct = Math.min(1, Math.max(0.06, total / 100));
+        const visualPct = Math.min(1, Math.max(0.08, total / 100));
         const targetOffset = RING_CIRCUMFERENCE * (1 - visualPct);
         elLcRingFill.style.strokeDasharray = `${RING_CIRCUMFERENCE}`;
         elLcRingFill.style.strokeDashoffset = `${targetOffset}`;
@@ -2564,53 +2471,26 @@
       }
     }
 
-    /* ── D. RENDER HACKERRANK PROGRESS ── */
+    /* ── D. RENDER HACKERRANK SQL HIGHLIGHT (NO PROBLEM SOLVING OR PYTHON COUNTS) ── */
     function renderHackerRankDashboard(data) {
       if (!data) return;
 
-      const total = data.problemsSolved ?? 67;
       const skills = data.skills || [];
-
-      if (lastRenderedHrSolved === null || lastRenderedHrSolved !== total) {
-        animateCountUp(elHrTotal, total);
-        lastRenderedHrSolved = total;
-      } else if (elHrTotal) {
-        elHrTotal.textContent = total;
-      }
-
       const sqlSkill = skills.find(s => s.name.toLowerCase() === 'sql');
-      const psSkill = skills.find(s => s.name.toLowerCase().includes('problem'));
-      const pySkill = skills.find(s => s.name.toLowerCase().includes('python'));
-
       const sqlCount = sqlSkill?.solved ?? 58;
       const sqlTotal = sqlSkill?.totalChallenges ?? 58;
-      const psCount = psSkill?.solved ?? 2;
-      const psTotal = psSkill?.totalChallenges ?? 563;
-      const pyCount = pySkill?.solved ?? 7;
-      const pyTotal = pySkill?.totalChallenges ?? 115;
 
       if (elHrSqlSolved) elHrSqlSolved.textContent = sqlCount;
       if (elHrSqlTotal) elHrSqlTotal.textContent = sqlTotal;
-      if (elHrPsSolved) elHrPsSolved.textContent = psCount;
-      if (elHrPsTotal) elHrPsTotal.textContent = psTotal;
-      if (elHrPySolved) elHrPySolved.textContent = pyCount;
-      if (elHrPyTotal) elHrPyTotal.textContent = pyTotal;
 
-      const sqlPctRaw = (sqlCount / sqlTotal) * 100;
-      const psPctRaw = (psCount / psTotal) * 100;
-      const pyPctRaw = (pyCount / pyTotal) * 100;
+      const elSqlRingNum = document.getElementById('hr-sql-ring-num');
+      if (elSqlRingNum) elSqlRingNum.textContent = `${sqlCount}/${sqlTotal}`;
 
-      if (elHrSqlPct) elHrSqlPct.textContent = `${sqlPctRaw.toFixed(0)}%`;
-      if (elHrPsPct) elHrPsPct.textContent = `${psPctRaw.toFixed(1)}%`;
-      if (elHrPyPct) elHrPyPct.textContent = `${pyPctRaw.toFixed(1)}%`;
-
-      // Dynamic visual bars derived from real solved percentages
+      const sqlPctRaw = sqlTotal > 0 ? (sqlCount / sqlTotal) * 100 : 100;
       if (elHrSqlBar) elHrSqlBar.style.width = `${Math.min(100, sqlPctRaw).toFixed(1)}%`;
-      if (elHrPsBar) elHrPsBar.style.width = `${Math.min(100, Math.max(psPctRaw * 3, psCount > 0 ? 4 : 0)).toFixed(1)}%`;
-      if (elHrPyBar) elHrPyBar.style.width = `${Math.min(100, Math.max(pyPctRaw * 2.5, pyCount > 0 ? 5 : 0)).toFixed(1)}%`;
 
       if (elHrRingFill) {
-        const visualPct = Math.min(1, Math.max(0.06, total / 120));
+        const visualPct = Math.min(1, Math.max(0.06, sqlTotal > 0 ? sqlCount / sqlTotal : 1));
         const targetOffset = RING_CIRCUMFERENCE * (1 - visualPct);
         elHrRingFill.style.strokeDasharray = `${RING_CIRCUMFERENCE}`;
         elHrRingFill.style.strokeDashoffset = `${targetOffset}`;
