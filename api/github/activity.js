@@ -75,28 +75,29 @@ module.exports = async function handler(req, res) {
       headers['Authorization'] = `token ${process.env.GITHUB_TOKEN}`;
     }
 
-    const [userRes, searchRes, eventsRes, starredRes] = await Promise.all([
+    const [userRes, searchRes, eventsRes, starredRes, reposRes] = await Promise.all([
       fetch(`https://api.github.com/users/${encodeURIComponent(username)}`, { headers }).catch(() => null),
       fetch(`https://api.github.com/search/commits?q=author:${encodeURIComponent(username)}&sort=author-date&order=desc&per_page=10`, {
         headers: { ...headers, 'Accept': 'application/vnd.github.cloak-preview+json' }
       }).catch(() => null),
       fetch(`https://api.github.com/users/${encodeURIComponent(username)}/events?per_page=30`, { headers }).catch(() => null),
-      fetch(`https://api.github.com/users/${encodeURIComponent(username)}/starred`, { headers }).catch(() => null)
+      fetch(`https://api.github.com/users/${encodeURIComponent(username)}/starred`, { headers }).catch(() => null),
+      fetch(`https://api.github.com/users/${encodeURIComponent(username)}/repos?sort=pushed&per_page=6`, { headers }).catch(() => null)
     ]);
 
-    let publicRepos = 25;
+    let publicRepos = 30;
     if (userRes && userRes.ok) {
       const userData = await userRes.json();
       publicRepos = userData.public_repos ?? publicRepos;
     }
 
     const recentCommits = [];
-    let totalCommits = 202;
+    let totalCommits = 216;
 
     if (searchRes && searchRes.ok) {
       const searchData = await searchRes.json();
       if (typeof searchData.total_count === 'number' && searchData.total_count > 0) {
-        totalCommits = Math.max(searchData.total_count, 202);
+        totalCommits = searchData.total_count;
       }
       if (Array.isArray(searchData.items)) {
         searchData.items.forEach(c => {
@@ -106,6 +107,35 @@ module.exports = async function handler(req, res) {
             sha: c.sha ? c.sha.substring(0, 7) : 'commit',
             date: c.commit?.author?.date || c.commit?.committer?.date || new Date().toISOString(),
             url: c.html_url || `https://github.com/${username}/${c.repository?.name}/commit/${c.sha}`
+          });
+        });
+      }
+    }
+
+    // Direct fetch from recently pushed repos (guarantees real-time accuracy even before search indexes)
+    if (reposRes && reposRes.ok) {
+      const pushedRepos = await reposRes.json();
+      if (Array.isArray(pushedRepos) && pushedRepos.length > 0) {
+        const topRepos = pushedRepos.slice(0, 4);
+        const commitFetches = topRepos.map(r =>
+          fetch(`https://api.github.com/repos/${encodeURIComponent(username)}/${encodeURIComponent(r.name)}/commits?per_page=10`, { headers })
+            .then(res => res.ok ? res.json() : [])
+            .then(cList => ({ repoName: r.name, commits: Array.isArray(cList) ? cList : [] }))
+            .catch(() => ({ repoName: r.name, commits: [] }))
+        );
+        const repoCommitResults = await Promise.all(commitFetches);
+        repoCommitResults.forEach(({ repoName, commits }) => {
+          commits.forEach(c => {
+            const sha = c.sha ? c.sha.substring(0, 7) : 'commit';
+            if (!recentCommits.some(rc => rc.sha === sha)) {
+              recentCommits.push({
+                repo: repoName,
+                message: c.commit?.message ? c.commit.message.split('\n')[0] : 'Code update',
+                sha,
+                date: c.commit?.author?.date || c.commit?.committer?.date || new Date().toISOString(),
+                url: c.html_url || `https://github.com/${username}/${repoName}/commit/${c.sha}`
+              });
+            }
           });
         });
       }
@@ -189,7 +219,7 @@ module.exports = async function handler(req, res) {
       username,
       publicRepos,
       totalCommits,
-      activeDays: 44,
+      activeDays: 50,
       starredRepositories,
       repositories: starredRepositories,
       recentActivity: recentCommits.slice(0, 10),
@@ -210,9 +240,9 @@ module.exports = async function handler(req, res) {
     }
     const fallbackResult = {
       username,
-      publicRepos: 25,
-      totalCommits: 202,
-      activeDays: 44,
+      publicRepos: 30,
+      totalCommits: 216,
+      activeDays: 50,
       starredRepositories: DEFAULT_STARRED_REPOSITORIES,
       repositories: DEFAULT_STARRED_REPOSITORIES,
       recentActivity: [
